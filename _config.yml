@@ -1,0 +1,2 @@
+# Jekyll salta le cartelle che iniziano col punto: .well-known serve all APK di Studio (assetlinks).
+include: [".well-known"]
